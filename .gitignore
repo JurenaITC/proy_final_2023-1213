@@ -1,0 +1,6 @@
+config/database.local.php
+.idea/
+.vscode/
+*.log
+tmp/
+
